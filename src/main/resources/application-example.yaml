@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: music-recommendation-system
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/music_recommender
+    username: your_username
+    password: your_password
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+
+app:
+  jwt:
+    secret: your-jwt-secret
+    expiration: 3600000
