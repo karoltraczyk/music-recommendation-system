@@ -14,7 +14,7 @@ import java.nio.file.Path;
 public class MusicRecommendationSystemApplication {
 
     private static final String TRACKS_FILE_PATH = "data/tracks.csv";
-    private static final String USER_LISTENING_HISTORY_FILE_PATH = "data/ulh400k.csv";
+    private static final String USER_LISTENING_HISTORY_FILE_PATH = "data/user_listening_history.csv";
 
     public static void main(String[] args) {
         SpringApplication.run(MusicRecommendationSystemApplication.class, args);
